@@ -4,7 +4,7 @@
 
 Publication-grade **physical oceanography observation figures** for Python (pandas, xarray, matplotlib, **gsw**).
 
-Part of the [OceanLab Figure family](../OCEANLAB-FIGURE-FAMILY.md) — install [`oceanlab-figure`](../oceanlab-figure/) router; complements [`oceanlab-seafloor`](../oceanlab-seafloor/) (GEBCO / 测线，待发布) for map context panels.
+Part of the [OceanLab Figure family](../OCEANLAB-FIGURE-FAMILY.md) — install [`oceanlab-figure`](../oceanlab-figure/) router; complements [`oceanlab-seafloor`](../oceanlab-seafloor/) (GEBCO / 测线) for map context panels.
 
 **Repository:** https://github.com/18862963313-arch/oceanlab-physocean
 
