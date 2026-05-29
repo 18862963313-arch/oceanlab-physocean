@@ -1,0 +1,5 @@
+Retrieval date: 2026-05-28
+URL: https://www.ndbc.noaa.gov/data/historical/stdmet/46012h2023.txt.gz
+Station: 46012 (Monterey Bay)
+Provider: NOAA NDBC
+Note: File contains Jan–Feb 2023 subset in current download.

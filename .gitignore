@@ -1,0 +1,21 @@
+# Demo / atlas data (download locally; do not commit large binaries)
+*.nc
+*.zip
+*.txt.gz
+demo-data/synthetic_cruise/
+
+# Large vector exports (keep PNG previews in repo)
+*.svg
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Matplotlib cache
+.mplconfig/
+
+# OS / editor
+.DS_Store
+*.swp

@@ -1,0 +1,5 @@
+Retrieval date: 2026-05-28
+URL: https://cchdo.ucsd.edu/data/42300/33RO20161119_ctd.nc
+Cruise: GO-SHIP P18 · expocode 33RO20161119
+Provider: CCHDO / GO-SHIP
+License: NOAA public domain (CC0-1.0 per CCHDO terms)

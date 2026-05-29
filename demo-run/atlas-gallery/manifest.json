@@ -1,0 +1,126 @@
+{
+  "generated_by": "scripts/generate_atlas_samples.py",
+  "families": {
+    "A": {
+      "family": "Vertical profiles",
+      "provider": "Argo GDAC (Ifremer ERDDAP)",
+      "dataset": "ArgoFloats",
+      "url": "https://erddap.ifremer.fr/erddap/tabledap/ArgoFloats",
+      "citation": "Argo (2024). https://doi.org/10.17882/42182",
+      "file": "demo-data/argo_nwpacific_subset.nc",
+      "chart_id": "ctd-profile",
+      "figure": "demo-run/atlas-gallery/figures/A_hydrographic_profiles.png"
+    },
+    "B": {
+      "family": "T–S diagrams",
+      "provider": "Argo GDAC (Ifremer ERDDAP)",
+      "dataset": "ArgoFloats",
+      "url": "https://erddap.ifremer.fr/erddap/tabledap/ArgoFloats",
+      "citation": "Argo (2024). https://doi.org/10.17882/42182",
+      "file": "demo-data/argo_nwpacific_subset.nc",
+      "chart_id": "ts-diagram",
+      "figure": "demo-run/atlas-gallery/figures/B_water_mass_diagrams.png"
+    },
+    "C": {
+      "family": "Vertical sections",
+      "provider": "CCHDO / GO-SHIP",
+      "dataset": "P18 · 33RO20161119 CTD",
+      "url": "https://cchdo.ucsd.edu/cruise/33RO20161119",
+      "citation": "GO-SHIP repeat hydrography (CCHDO expocode 33RO20161119)",
+      "file": "demo-data/goship_p18_33RO20161119_ctd.nc",
+      "chart_id": "section-filled",
+      "figure": "demo-run/atlas-gallery/figures/C_sections.png"
+    },
+    "D": {
+      "family": "Hovmöller",
+      "provider": "Argo GDAC (Ifremer ERDDAP)",
+      "dataset": "Repeat float profiles · platform 2903661",
+      "url": "https://erddap.ifremer.fr/erddap/tabledap/ArgoFloats",
+      "citation": "Argo (2024); float time series — not mooring",
+      "file": "demo-data/argo_nwpacific_subset.nc",
+      "chart_id": "hovmoller-depth-time",
+      "note": "Same float, multiple cycles",
+      "figure": "demo-run/atlas-gallery/figures/D_hovmoller.png"
+    },
+    "E": {
+      "family": "Time series & forcing",
+      "provider": "NOAA NDBC",
+      "dataset": "Station 46012 · stdmet 2023",
+      "url": "https://www.ndbc.noaa.gov/station_page.php?station=46012",
+      "citation": "NDBC standard meteorological data",
+      "file": "demo-data/ndbc_46012_2023.txt.gz",
+      "chart_id": "met-timeseries",
+      "figure": "demo-run/atlas-gallery/figures/E_time_series.png"
+    },
+    "F": {
+      "family": "Wind rose",
+      "provider": "NOAA NDBC",
+      "dataset": "Station 46012 · WDIR/WSPD 2023",
+      "url": "https://www.ndbc.noaa.gov/station_page.php?station=46012",
+      "citation": "NDBC; wind direction convention = from",
+      "file": "demo-data/ndbc_46012_2023.txt.gz",
+      "chart_id": "wind-rose",
+      "figure": "demo-run/atlas-gallery/figures/F_wind_rose.png"
+    },
+    "G": {
+      "family": "Vectors / sticks",
+      "provider": "NOAA NDBC",
+      "dataset": "Station 46012 · wind u,v from WDIR/WSPD",
+      "url": "https://www.ndbc.noaa.gov/station_page.php?station=46012",
+      "citation": "NDBC in-situ wind vectors (met sticks)",
+      "file": "demo-data/ndbc_46012_2023.txt.gz",
+      "chart_id": "stick-plot-time",
+      "figure": "demo-run/atlas-gallery/figures/G_vector_sticks.png"
+    },
+    "H": {
+      "family": "Spectra & waves",
+      "provider": "NOAA NDBC",
+      "dataset": "Station 46012 · WSPD & WVHT 2023",
+      "url": "https://www.ndbc.noaa.gov/station_page.php?station=46012",
+      "citation": "NDBC; PSD of buoy wind speed & wave height",
+      "file": "demo-data/ndbc_46012_2023.txt.gz",
+      "chart_id": "spectrum-1d",
+      "figure": "demo-run/atlas-gallery/figures/H_spectra_waves.png"
+    },
+    "I": {
+      "family": "Stratification",
+      "provider": "Argo GDAC + TEOS-10 (gsw)",
+      "dataset": "ArgoFloats · MLD Δσ₀=0.03",
+      "url": "https://erddap.ifremer.fr/erddap/tabledap/ArgoFloats",
+      "citation": "Argo + gsw; MLD criterion in caption",
+      "file": "demo-data/argo_nwpacific_subset.nc",
+      "chart_id": "mld-profile",
+      "figure": "demo-run/atlas-gallery/figures/I_stratification.png"
+    },
+    "J": {
+      "family": "BGC tracers",
+      "provider": "CCHDO / GO-SHIP",
+      "dataset": "P18 CTD oxygen · 33RO20161119",
+      "url": "https://cchdo.ucsd.edu/cruise/33RO20161119",
+      "citation": "GO-SHIP CTD O₂ (µmol kg⁻¹)",
+      "file": "demo-data/goship_p18_33RO20161119_ctd.nc",
+      "chart_id": "section-oxygen",
+      "figure": "demo-run/atlas-gallery/figures/J_biogeochem.png"
+    },
+    "K": {
+      "family": "Cruise composite",
+      "provider": "CCHDO / GO-SHIP",
+      "dataset": "P18 · map + section + θ–S",
+      "url": "https://cchdo.ucsd.edu/cruise/33RO20161119",
+      "citation": "GO-SHIP P18 (CCHDO)",
+      "file": "demo-data/goship_p18_33RO20161119_ctd.nc",
+      "chart_id": "cruise-multipanel",
+      "figure": "demo-run/atlas-gallery/figures/K_cruise_composite.png"
+    },
+    "L": {
+      "family": "QC overlay",
+      "provider": "Argo GDAC QC flags",
+      "dataset": "ArgoFloats · TEMP/PSAL/PRES QC",
+      "url": "https://erddap.ifremer.fr/erddap/tabledap/ArgoFloats",
+      "citation": "Argo real-time QC flags",
+      "file": "demo-data/argo_nwpacific_subset.nc",
+      "chart_id": "qc-overlay",
+      "figure": "demo-run/atlas-gallery/figures/L_qc_context.png"
+    }
+  }
+}

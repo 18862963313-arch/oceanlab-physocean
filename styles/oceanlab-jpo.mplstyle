@@ -1,0 +1,32 @@
+# OceanLab JPO / AMS matplotlib style
+# Load with: plt.style.use("path/to/oceanlab-jpo.mplstyle")
+
+font.family: sans-serif
+font.sans-serif: Arial, Helvetica, DejaVu Sans
+font.size: 8
+axes.labelsize: 8
+axes.titlesize: 9
+xtick.labelsize: 7
+ytick.labelsize: 7
+legend.fontsize: 7
+
+svg.fonttype: none
+pdf.fonttype: 42
+ps.fonttype: 42
+
+axes.spines.top: False
+axes.spines.right: False
+axes.linewidth: 0.8
+axes.grid: False
+
+legend.frameon: False
+
+lines.linewidth: 1.0
+lines.markersize: 3
+
+figure.dpi: 100
+savefig.dpi: 300
+savefig.bbox: tight
+savefig.pad_inches: 0.02
+
+image.cmap: viridis

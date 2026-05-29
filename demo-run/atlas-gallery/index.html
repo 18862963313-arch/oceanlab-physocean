@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OceanLab physocean · Chart Atlas v3 (真实数据)</title>
+  <style>
+    :root { --bg:#0a1628; --card:#112240; --border:#1e3a5f; --text:#e8f1fa; --muted:#8ba3bc; --accent:#5ba4c9; --src:#9fd4b0; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",Arial,sans-serif;
+      background:linear-gradient(165deg,#071018,#0a1628 40%,#0d2137); color:var(--text); line-height:1.55; }
+    .wrap { max-width:1200px; margin:0 auto; padding:2rem 1.25rem 4rem; }
+    header { margin-bottom:1.5rem; border-bottom:1px solid var(--border); padding-bottom:1.25rem; }
+    h1 { font-size:1.5rem; }
+    .sub { color:var(--muted); font-size:0.9rem; margin-top:0.4rem; }
+    .pill { display:inline-block; font-size:0.7rem; padding:0.2rem 0.55rem; border-radius:999px;
+      background:rgba(26,107,138,.35); border:1px solid #1a6b8a; color:#b8d4e8; margin:0.35rem 0.35rem 0 0; }
+    .pill.live { background:rgba(22,160,133,.25); border-color:#16A085; color:#7dcea0; }
+    .intro { background:var(--card); border:1px solid var(--border); border-radius:12px;
+      padding:1rem 1.2rem; margin-bottom:1.5rem; font-size:0.86rem; color:var(--muted); }
+    .intro strong { color:var(--text); }
+    table { width:100%; border-collapse:separate; border-spacing:0 0.85rem; }
+    th { text-align:left; font-size:0.68rem; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); padding:0 0.5rem 0.35rem; }
+    .row td { background:var(--card); border:1px solid var(--border); vertical-align:top; }
+    .row td:first-child { width:22%; padding:1rem 1rem; border-radius:12px 0 0 12px; }
+    .row td:nth-child(2) { width:24%; padding:1rem 0.9rem; font-size:0.78rem; color:var(--src); }
+    .row td:last-child { padding:0.65rem; border-radius:0 12px 12px 0; }
+    .fid { font-size:0.68rem; font-weight:700; color:var(--accent); background:rgba(91,164,201,.15);
+      padding:0.12rem 0.45rem; border-radius:4px; }
+    .fname { font-size:1rem; font-weight:600; margin:0.35rem 0; color:var(--text); }
+    .fdesc { font-size:0.78rem; color:var(--muted); margin-bottom:0.45rem; }
+    .ids { font-size:0.72rem; color:#7ec8e3; font-family:ui-monospace,monospace; line-height:1.55; }
+    .src-name { font-weight:600; color:var(--text); margin-bottom:0.25rem; }
+    .src-dataset { color:var(--muted); margin-bottom:0.35rem; }
+    .src-dataset code { color:#a8d4ea; font-size:0.72rem; }
+    .src a { color:#7ec8e3; word-break:break-all; }
+    .src cite { display:block; margin-top:0.35rem; font-size:0.72rem; color:var(--muted); font-style:normal; }
+    .fig { background:#fff; border-radius:8px; overflow:hidden; box-shadow:0 4px 20px rgba(0,0,0,.35); }
+    .fig img { display:block; width:100%; height:auto; }
+    .cap { font-size:0.7rem; color:var(--muted); text-align:center; padding:0.4rem 0.5rem 0; }
+    footer { margin-top:2rem; font-size:0.76rem; color:var(--muted); border-top:1px solid var(--border); padding-top:1rem; }
+    @media(max-width:900px){ table,tbody,tr,td{display:block;width:100%;} .row td{border-radius:0;} .row td:first-child{border-radius:12px 12px 0 0;} .row td:last-child{border-radius:0 0 12px 12px;} }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>OceanLab physocean · Chart Atlas v3</h1>
+    <p class="sub"><strong>12 家族 · 101 chart ID · 真实权威 open data 出图</strong></p>
+    <span class="pill live">真实数据</span>
+    <span class="pill">Argo · CCHDO · NDBC</span>
+    <span class="pill">manifest.json</span>
+  </header>
+
+  <div class="intro">
+    每行一族，样图来自<strong>可引用公开数据源</strong>（非合成随机数）。数据源映射见
+    <code>manifest.json</code> 与 <code>references/data-sources/atlas-gallery-sources.md</code>。<br>
+    下载数据：<code>.venv/bin/python scripts/download_atlas_data.py</code><br>
+    重新出图：<code>.venv/bin/python scripts/generate_atlas_samples.py</code>
+  </div>
+
+  <table>
+    <thead><tr><th>家族</th><th>权威数据源</th><th>样图</th></tr></thead>
+    <tbody>
+      <tr class="row">
+        <td><span class="fid">A</span><div class="fname">垂直剖面</div><p class="fdesc">CT/SA/σ vs 压力</p><div class="ids">ctd-profile</div></td>
+        <td class="src"><div class="src-name">Argo GDAC · Ifremer ERDDAP</div><div class="src-dataset"><code>demo-data/argo_nwpacific_subset.nc</code><br>25–30°N, 130–135°E · 2020–2023</div><a href="https://erddap.ifremer.fr/erddap/tabledap/ArgoFloats">ArgoFloats</a><cite>Argo (2024) doi:10.17882/42182</cite></td>
+        <td><div class="fig"><img src="figures/A_hydrographic_profiles.png" alt="A"/></div><p class="cap">真实 Argo · gsw CT/SA/σ₀</p></td>
+      </tr>
+      <tr class="row">
+        <td><span class="fid">B</span><div class="fname">T–S / 水团</div><div class="ids">ts-diagram</div></td>
+        <td class="src"><div class="src-name">Argo GDAC · Ifremer ERDDAP</div><div class="src-dataset">同上 · 8 个 float casts</div><a href="https://erddap.ifremer.fr/erddap/tabledap/ArgoFloats">ArgoFloats</a><cite>θ–SA + gsw σ₀ 等值线</cite></td>
+        <td><div class="fig"><img src="figures/B_water_mass_diagrams.png" alt="B"/></div><p class="cap">真实 Argo θ–S</p></td>
+      </tr>
+      <tr class="row">
+        <td><span class="fid">C</span><div class="fname">垂直断面</div><div class="ids">section-filled</div></td>
+        <td class="src"><div class="src-name">CCHDO / GO-SHIP</div><div class="src-dataset"><code>demo-data/goship_p18_33RO20161119_ctd.nc</code><br>P18 · expocode 33RO20161119</div><a href="https://cchdo.ucsd.edu/cruise/33RO20161119">cchdo.ucsd.edu/cruise/33RO20161119</a><cite>船测 CTD 子午断面 · θ vs 纬度</cite></td>
+        <td><div class="fig"><img src="figures/C_sections.png" alt="C"/></div><p class="cap">GO-SHIP P18 真实 θ 断面</p></td>
+      </tr>
+      <tr class="row">
+        <td><span class="fid">D</span><div class="fname">Hovmöller</div><div class="ids">hovmoller-depth-time</div></td>
+        <td class="src"><div class="src-name">Argo GDAC · 同一 float 多周期</div><div class="src-dataset">platform <code>2903661</code> · NW Pacific box</div><a href="https://erddap.ifremer.fr/erddap/tabledap/ArgoFloats">ArgoFloats</a><cite>⚠ 非 mooring；caption 须说明 float 重复剖面</cite></td>
+        <td><div class="fig"><img src="figures/D_hovmoller.png" alt="D"/></div><p class="cap">Argo 重复剖面 time–depth</p></td>
+      </tr>
+      <tr class="row">
+        <td><span class="fid">E</span><div class="fname">时序 / 强迫</div><div class="ids">met-timeseries</div></td>
+        <td class="src"><div class="src-name">NOAA NDBC · in-situ buoy</div><div class="src-dataset"><code>demo-data/ndbc_46012_2023.txt.gz</code><br>Station 46012 · Monterey Bay</div><a href="https://www.ndbc.noaa.gov/station_page.php?station=46012">NDBC 46012</a><cite>WSPD + SLP · 2023 stdmet（文件含 Jan–Feb 子集）</cite></td>
+        <td><div class="fig"><img src="figures/E_time_series.png" alt="E"/></div><p class="cap">NDBC 实测风/气压</p></td>
+      </tr>
+      <tr class="row">
+        <td><span class="fid">F</span><div class="fname">玫瑰 / 方向</div><div class="ids">wind-rose</div></td>
+        <td class="src"><div class="src-name">NOAA NDBC</div><div class="src-dataset">WDIR + WSPD · station 46012</div><a href="https://www.ndbc.noaa.gov/station_page.php?station=46012">NDBC 46012</a><cite>风向 convention = <strong>from</strong>（WMO）</cite></td>
+        <td><div class="fig"><img src="figures/F_wind_rose.png" alt="F"/></div><p class="cap">NDBC 风向玫瑰</p></td>
+      </tr>
+      <tr class="row">
+        <td><span class="fid">G</span><div class="fname">矢量 / sticks</div><div class="ids">stick-plot-time</div></td>
+        <td class="src"><div class="src-name">NOAA NDBC</div><div class="src-dataset">u,v 由 WDIR/WSPD 分解 · 46012</div><a href="https://www.ndbc.noaa.gov/station_page.php?station=46012">NDBC 46012</a><cite>实测风矢量 stick（非 ADCP 海流；ADCP → Tier B）</cite></td>
+        <td><div class="fig"><img src="figures/G_vector_sticks.png" alt="G"/></div><p class="cap">NDBC 风 stick + 风速</p></td>
+      </tr>
+      <tr class="row">
+        <td><span class="fid">H</span><div class="fname">谱 / 波浪</div><div class="ids">spectrum-1d</div></td>
+        <td class="src"><div class="src-name">NOAA NDBC</div><div class="src-dataset">WSPD · WVHT PSD · 46012</div><a href="https://www.ndbc.noaa.gov/station_page.php?station=46012">NDBC 46012</a><cite>由 10-min 实测序列计算 PSD</cite></td>
+        <td><div class="fig"><img src="figures/H_spectra_waves.png" alt="H"/></div><p class="cap">NDBC 风速/波高谱</p></td>
+      </tr>
+      <tr class="row">
+        <td><span class="fid">I</span><div class="fname">层结 / 衍生</div><div class="ids">mld-profile · N²</div></td>
+        <td class="src"><div class="src-name">Argo + TEOS-10 (gsw)</div><div class="src-dataset">Argo profile · MLD Δσ₀=0.03 · N²</div><a href="https://erddap.ifremer.fr/erddap/tabledap/ArgoFloats">ArgoFloats</a><cite>gsw.Nsquared · 真实剖面衍生</cite></td>
+        <td><div class="fig"><img src="figures/I_stratification.png" alt="I"/></div><p class="cap">Argo MLD + Brunt–Väisälä N²</p></td>
+      </tr>
+      <tr class="row">
+        <td><span class="fid">J</span><div class="fname">BGC / 示踪剂</div><div class="ids">section-oxygen</div></td>
+        <td class="src"><div class="src-name">CCHDO / GO-SHIP</div><div class="src-dataset">P18 CTD O₂ · <code>ctd_oxygen</code></div><a href="https://cchdo.ucsd.edu/cruise/33RO20161119">CCHDO P18</a><cite>µmol kg⁻¹ · 船测 CTD 溶解氧</cite></td>
+        <td><div class="fig"><img src="figures/J_biogeochem.png" alt="J"/></div><p class="cap">GO-SHIP 真实 O₂ 断面</p></td>
+      </tr>
+      <tr class="row">
+        <td><span class="fid">K</span><div class="fname">航次 composite</div><div class="ids">cruise-multipanel</div></td>
+        <td class="src"><div class="src-name">CCHDO / GO-SHIP P18</div><div class="src-dataset">站位 track + S 断面 + T–S casts</div><a href="https://cchdo.ucsd.edu/cruise/33RO20161119">CCHDO P18</a><cite>Fig.1 式 composite · 站位图非 GEBCO</cite></td>
+        <td><div class="fig"><img src="figures/K_cruise_composite.png" alt="K"/></div><p class="cap">P18 站位 + 断面 + T–S</p></td>
+      </tr>
+      <tr class="row">
+        <td><span class="fid">L</span><div class="fname">QC / 辅助</div><div class="ids">qc-overlay · qc-summary-bar</div></td>
+        <td class="src"><div class="src-name">Argo GDAC QC flags</div><div class="src-dataset">TEMP/PSAL/PRES QC · 全 box 统计</div><a href="https://erddap.ifremer.fr/erddap/tabledap/ArgoFloats">ArgoFloats</a><cite>真实 QC 标记 overlay + 摘要</cite></td>
+        <td><div class="fig"><img src="figures/L_qc_context.png" alt="L"/></div><p class="cap">Argo QC 真实 flag</p></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <footer>
+    机器可读映射：<code>demo-run/atlas-gallery/manifest.json</code><br>
+    文档：<code>references/data-sources/atlas-gallery-sources.md</code><br>
+    OceanLab · oceanlab-physocean · atlas v3 · real open data
+  </footer>
+</div>
+</body>
+</html>
